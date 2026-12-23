@@ -72,20 +72,35 @@ Jika ingin mengonlinekan Warung Desa menggunakan shared hosting (cPanel):
 Struktur Folder 
 
 warungdesa/
+
 ├── css/                # File stylesheet
+
 ├── img/                # Aset gambar / ikon
+
 ├── produk/             # Folder penyimpanan foto produk
+
 ├── db.php              # Koneksi database MySQL
+
 ├── index.php           # Halaman utama (katalog, kategori, pencarian)
+
 ├── produk.php          # Halaman daftar produk
+
 ├── detail-produk.php   # Halaman detail produk & pesan via WhatsApp
+
 ├── login.php           # Login administrator
+
 ├── keluar.php          # Logout administrator
+
 ├── dashboard.php       # Dashboard admin
+
 ├── data-kategori.php   # Data kategori produk (admin)
+
 ├── edit-kategori.php   # Edit kategori produk (admin)
+
 ├── data-produk.php     # Data produk (admin)
+
 ├── edit-produk.php     # Edit produk (admin)
+
 └── README.md
 
 Catatan Pengembangan Selanjutnya
