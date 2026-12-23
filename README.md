@@ -68,18 +68,23 @@ Jika ingin mengonlinekan Warung Desa menggunakan shared hosting (cPanel):
 - Aktifkan SSL/HTTPS di hosting agar website aman diakses.
 
 
-Struktur Folder (Contoh)
+Struktur Folder 
 
 warungdesa/
-├── assets/          # Gambar pratinjau & aset statis
-├── css/             # File stylesheet
-├── produk/          # Folder penyimpanan foto produk
-├── db.php           # Koneksi database MySQL
-├── index.php        # Halaman utama (katalog, kategori, pencarian)
-├── produk.php       # Halaman daftar produk
-├── detail-produk.php# Halaman detail produk & tombol pesan WhatsApp
-├── login.php        # Login administrator
-├── dashboard.php    # Dashboard admin
+├── css/                # File stylesheet
+├── img/                # Aset gambar / ikon
+├── produk/             # Folder penyimpanan foto produk
+├── db.php              # Koneksi database MySQL
+├── index.php           # Halaman utama (katalog, kategori, pencarian)
+├── produk.php          # Halaman daftar produk
+├── detail-produk.php   # Halaman detail produk & pesan via WhatsApp
+├── login.php           # Login administrator
+├── keluar.php          # Logout administrator
+├── dashboard.php       # Dashboard admin
+├── data-kategori.php   # Data kategori produk (admin)
+├── edit-kategori.php   # Edit kategori produk (admin)
+├── data-produk.php     # Data produk (admin)
+├── edit-produk.php     # Edit produk (admin)
 └── README.md
 
 Catatan Pengembangan Selanjutnya
