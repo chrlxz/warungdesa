@@ -1,4 +1,5 @@
 Warung Desa — Web E-Commerce UMKM Lokal
+
 Tentang Proyek
 Warung Desa adalah platform e-commerce berbasis web yang dirancang untuk mendukung digitalisasi UMKM lokal melalui katalog produk digital dan sistem pemesanan online yang sederhana dan cepat.
 Melalui aplikasi ini, pelanggan dapat menjelajahi kategori produk, mencari produk secara dinamis, dan melakukan pemesanan langsung melalui WhatsApp. Di sisi pengelola, tersedia dashboard administrator untuk mengelola data produk dan informasi toko secara terpusat.
